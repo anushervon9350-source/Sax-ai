@@ -1,0 +1,13 @@
+
+---
+
+## 🚀 **ИНСТРУКЦИЯ ПО ДЕПЛОЮ НА VERCEL**
+
+### **1. Создай репозиторий на GitHub**
+
+```bash
+git init
+git add .
+git commit -m "SAX AI - первый релиз"
+git remote add origin https://github.com/твой-ник/sax-ai.git
+git push -u origin main
